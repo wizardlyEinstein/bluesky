@@ -6,5 +6,3 @@ resources:
 - bluesky.yaml
 - namespace.yaml
 
-generators:
-- secrets.yaml
